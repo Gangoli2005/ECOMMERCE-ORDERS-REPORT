@@ -74,8 +74,6 @@ The Power BI report features a dark/modern Fluent-themed executive layout split 
 ## How to Use
 
 1. Clone or download this repository:
-   ```bash
-   git clone https://github.com/gangoli2005/<your-repo-name>.git
-   ```
+   git clone https://github.com/gangoli2005/ECOMMERCE-ORDERS-REPORT.git
 2. Open `Project1_QuickCommerce_Delivery_Operations_2026.xlsx` in Microsoft Excel to inspect the 1,200-row dataset, executive KPI formulas, and pivot tables.
 3. Open `ECOMMERCE ORDERS REPORT.pbix` in **Power BI Desktop** to interact with the two-page dashboard and filter metrics by city, category, weather, and payment mode.
